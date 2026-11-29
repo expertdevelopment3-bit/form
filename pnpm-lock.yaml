@@ -30,11 +30,11 @@ importers:
         specifier: ^3.0.0
         version: 3.0.2(react-dom@18.3.1(react@18.3.1))(react-router@7.18.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
       '@shopify/shopify-app-session-storage-prisma':
-        specifier: ^11.0.0
-        version: 11.0.1(@prisma/client@6.19.3(prisma@6.19.3(typescript@5.9.3))(typescript@5.9.3))(@shopify/shopify-api@15.0.1)(@shopify/shopify-app-session-storage@7.0.1(@shopify/shopify-api@15.0.1))(prisma@6.19.3(typescript@5.9.3))
+        specifier: ^11.0.3
+        version: 11.0.3(@prisma/client@6.19.3(prisma@6.19.3(typescript@5.9.3))(typescript@5.9.3))(@shopify/shopify-api@15.0.1)(@shopify/shopify-app-session-storage@7.0.1(@shopify/shopify-api@15.0.1))(prisma@6.19.3(typescript@5.9.3))
       isbot:
-        specifier: ^5.1.31
-        version: 5.2.2
+        specifier: ^5.2.3
+        version: 5.2.3
       prisma:
         specifier: ^6.16.3
         version: 6.19.3(typescript@5.9.3)
@@ -1209,8 +1209,8 @@ packages:
       react-dom: '>=18'
       react-router: ^7.6.2
 
-  '@shopify/shopify-app-session-storage-prisma@11.0.1':
-    resolution: {integrity: sha512-foafXTxvOSgVJZGxLQiJ7e9MW3XwOX1SlJZOwcZTWrKJ0gNkMCSTyt1Pd0763W0tYaR847U90RcPxkAQ5k709A==}
+  '@shopify/shopify-app-session-storage-prisma@11.0.3':
+    resolution: {integrity: sha512-Hq83f2AYm8u3l33VyVUrrFnBjzojc04HXaprCUVpRkyzbfyxhUiecxLPE3rfkdXEJIVXYOJDKb06ga6TalaMew==}
     peerDependencies:
       '@prisma/client': ^6.19.0
       '@shopify/shopify-api': ^15.0.0
@@ -2609,8 +2609,8 @@ packages:
   isarray@2.0.5:
     resolution: {integrity: sha512-xHjhDr3cNBK0BzdUJSPXZntQUx/mwMS5Rw4A7lPJ90XGAO6ISP/ePDNuo0vhqOZU+UD5JoodwCAAoZQd3FeAKw==}
 
-  isbot@5.2.2:
-    resolution: {integrity: sha512-iQcBXcd+Rv/pkubRyGh2utW2j1oPG5hZY6TUhVPpqK4G+o3IbxpJNx04hgksjc/N7GK5pEorUxDeg31cFgEk/w==}
+  isbot@5.2.3:
+    resolution: {integrity: sha512-e8gGz3VzAuImtTMnB5PqNRRWGAswObTc+X+X5a8PttKT78VSSFec98w9ZwUoy6jJdlvJkVdLiN+WMgA8TewoZg==}
     engines: {node: '>=18'}
 
   isexe@2.0.0:
@@ -4821,7 +4821,7 @@ snapshots:
       dedent: 1.7.2
       es-module-lexer: 1.7.0
       exit-hook: 2.2.1
-      isbot: 5.2.2
+      isbot: 5.2.3
       jsesc: 3.0.2
       lodash: 4.18.1
       p-map: 7.1.1
@@ -5027,7 +5027,7 @@ snapshots:
       '@shopify/graphql-client': 2.0.1
       '@shopify/storefront-api-client': 2.0.1
       compare-versions: 6.1.1
-      isbot: 5.2.2
+      isbot: 5.2.3
       jose: 5.10.0
       lossless-json: 4.3.2
       tslib: 2.8.1
@@ -5039,12 +5039,12 @@ snapshots:
       '@shopify/shopify-app-session-storage': 7.0.1(@shopify/shopify-api@15.0.1)
       '@shopify/storefront-api-client': 2.0.1
       compare-versions: 6.1.1
-      isbot: 5.2.2
+      isbot: 5.2.3
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       react-router: 7.18.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
 
-  '@shopify/shopify-app-session-storage-prisma@11.0.1(@prisma/client@6.19.3(prisma@6.19.3(typescript@5.9.3))(typescript@5.9.3))(@shopify/shopify-api@15.0.1)(@shopify/shopify-app-session-storage@7.0.1(@shopify/shopify-api@15.0.1))(prisma@6.19.3(typescript@5.9.3))':
+  '@shopify/shopify-app-session-storage-prisma@11.0.3(@prisma/client@6.19.3(prisma@6.19.3(typescript@5.9.3))(typescript@5.9.3))(@shopify/shopify-api@15.0.1)(@shopify/shopify-app-session-storage@7.0.1(@shopify/shopify-api@15.0.1))(prisma@6.19.3(typescript@5.9.3))':
     dependencies:
       '@prisma/client': 6.19.3(prisma@6.19.3(typescript@5.9.3))(typescript@5.9.3)
       '@shopify/shopify-api': 15.0.1
@@ -6699,7 +6699,7 @@ snapshots:
 
   isarray@2.0.5: {}
 
-  isbot@5.2.2: {}
+  isbot@5.2.3: {}
 
   isexe@2.0.0: {}
 
